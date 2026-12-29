@@ -6,7 +6,7 @@ I'm a second-year Computer Science student at VIT Vellore, and I build AI produc
 
 ### [Turnwise](https://github.com/kondurutejas/Turnwise)
 
-An AI coach that gives people feedback on their work conversations and keeps private talk private.
+An AI coach that gives people feedback on their work conversations and is built to hold back private talk.
 
 <a href="https://github.com/kondurutejas/Turnwise"><picture><source media="(prefers-color-scheme: dark)" srcset="./motion/turnwise-dark.svg"><img src="./motion/turnwise-light.svg" width="100%" alt="A stream of speech reaches a gate. Work talk passes through and private talk is stopped."></picture></a>
 
